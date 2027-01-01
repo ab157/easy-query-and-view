@@ -1,0 +1,277 @@
+{
+  "mode": "agent",
+  "summary": {
+    "overall.cost": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "sales.cost": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "overall.tokens": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "sales.tokens": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "overall.clarification": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.clarification": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.execution": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.execution": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.correct": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.correct": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.complete": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.complete": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.chart": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.chart": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.insight": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.insight": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.followup": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.followup": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.cost": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "saas.tokens": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "saas.clarification": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.execution": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.correct": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.complete": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.chart": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.insight": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.followup": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.cost": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "inventory.tokens": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "inventory.clarification": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.execution": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.correct": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.complete": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.chart": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.insight": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.followup": {
+      "mean": 1,
+      "sd": 0.0
+    }
+  },
+  "runs": [
+    {
+      "metrics": {
+        "overall.cost": 0,
+        "sales.cost": 0,
+        "overall.tokens": 0,
+        "sales.tokens": 0,
+        "overall.clarification": 1,
+        "sales.clarification": 1,
+        "overall.execution": 1,
+        "sales.execution": 1,
+        "overall.correct": 1,
+        "sales.correct": 1,
+        "overall.complete": 1,
+        "sales.complete": 1,
+        "overall.chart": 1,
+        "sales.chart": 1,
+        "overall.insight": 1,
+        "sales.insight": 1,
+        "overall.followup": 1,
+        "sales.followup": 1,
+        "saas.cost": 0,
+        "saas.tokens": 0,
+        "saas.clarification": 1,
+        "saas.execution": 1,
+        "saas.correct": 1,
+        "saas.complete": 1,
+        "saas.chart": 1,
+        "saas.insight": 1,
+        "saas.followup": 1,
+        "inventory.cost": 0,
+        "inventory.tokens": 0,
+        "inventory.clarification": 1,
+        "inventory.execution": 1,
+        "inventory.correct": 1,
+        "inventory.complete": 1,
+        "inventory.chart": 1,
+        "inventory.insight": 1,
+        "inventory.followup": 1
+      },
+      "failures": [],
+      "seconds": 5.552337169647217
+    },
+    {
+      "metrics": {
+        "overall.cost": 0,
+        "sales.cost": 0,
+        "overall.tokens": 0,
+        "sales.tokens": 0,
+        "overall.clarification": 1,
+        "sales.clarification": 1,
+        "overall.execution": 1,
+        "sales.execution": 1,
+        "overall.correct": 1,
+        "sales.correct": 1,
+        "overall.complete": 1,
+        "sales.complete": 1,
+        "overall.chart": 1,
+        "sales.chart": 1,
+        "overall.insight": 1,
+        "sales.insight": 1,
+        "overall.followup": 1,
+        "sales.followup": 1,
+        "saas.cost": 0,
+        "saas.tokens": 0,
+        "saas.clarification": 1,
+        "saas.execution": 1,
+        "saas.correct": 1,
+        "saas.complete": 1,
+        "saas.chart": 1,
+        "saas.insight": 1,
+        "saas.followup": 1,
+        "inventory.cost": 0,
+        "inventory.tokens": 0,
+        "inventory.clarification": 1,
+        "inventory.execution": 1,
+        "inventory.correct": 1,
+        "inventory.complete": 1,
+        "inventory.chart": 1,
+        "inventory.insight": 1,
+        "inventory.followup": 1
+      },
+      "failures": [],
+      "seconds": 5.534194231033325
+    },
+    {
+      "metrics": {
+        "overall.cost": 0,
+        "sales.cost": 0,
+        "overall.tokens": 0,
+        "sales.tokens": 0,
+        "overall.clarification": 1,
+        "sales.clarification": 1,
+        "overall.execution": 1,
+        "sales.execution": 1,
+        "overall.correct": 1,
+        "sales.correct": 1,
+        "overall.complete": 1,
+        "sales.complete": 1,
+        "overall.chart": 1,
+        "sales.chart": 1,
+        "overall.insight": 1,
+        "sales.insight": 1,
+        "overall.followup": 1,
+        "sales.followup": 1,
+        "saas.cost": 0,
+        "saas.tokens": 0,
+        "saas.clarification": 1,
+        "saas.execution": 1,
+        "saas.correct": 1,
+        "saas.complete": 1,
+        "saas.chart": 1,
+        "saas.insight": 1,
+        "saas.followup": 1,
+        "inventory.cost": 0,
+        "inventory.tokens": 0,
+        "inventory.clarification": 1,
+        "inventory.execution": 1,
+        "inventory.correct": 1,
+        "inventory.complete": 1,
+        "inventory.chart": 1,
+        "inventory.insight": 1,
+        "inventory.followup": 1
+      },
+      "failures": [],
+      "seconds": 5.523841142654419
+    }
+  ]
+}

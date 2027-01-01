@@ -1,0 +1,30 @@
+{
+  "generation": {
+    "n": 100,
+    "seconds": 12.585,
+    "perSecond": 7.95,
+    "first": 380.7,
+    "complete": 410.4
+  },
+  "cold": {
+    "n": 100,
+    "seconds": 9.735,
+    "perSecond": 10.27,
+    "first": 384.6,
+    "complete": 411.4
+  },
+  "filter": {
+    "n": 100,
+    "seconds": 7.073,
+    "perSecond": 14.14,
+    "first": 337.4,
+    "complete": 358.9
+  },
+  "cache": {
+    "n": 100,
+    "seconds": 7.3,
+    "perSecond": 13.7,
+    "first": 303.6,
+    "complete": 329.5
+  }
+}

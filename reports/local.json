@@ -1,0 +1,904 @@
+{
+  "mode": "local",
+  "summary": {
+    "overall.cost": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "sales.cost": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "overall.tokens": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "sales.tokens": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "overall.clarification": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.clarification": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.calls": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "sales.calls": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "overall.fallback": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "sales.fallback": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "overall.execution": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.execution": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.correct": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.correct": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.complete": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.complete": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.chart": {
+      "mean": 0.9578947368421052,
+      "sd": 0.0
+    },
+    "sales.chart": {
+      "mean": 0.9672131147540983,
+      "sd": 0.0
+    },
+    "overall.insight": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.insight": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.retrieval": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.retrieval": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "overall.followup": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "sales.followup": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.cost": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "saas.tokens": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "saas.clarification": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.calls": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "saas.fallback": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "saas.execution": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.correct": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.complete": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.chart": {
+      "mean": 0.9534883720930233,
+      "sd": 0.0
+    },
+    "saas.insight": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.retrieval": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "saas.followup": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.cost": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "inventory.tokens": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "inventory.clarification": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.calls": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "inventory.fallback": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "inventory.execution": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.correct": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.complete": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.chart": {
+      "mean": 0.948051948051948,
+      "sd": 0.0
+    },
+    "inventory.insight": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.retrieval": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "inventory.followup": {
+      "mean": 1,
+      "sd": 0.0
+    }
+  },
+  "runs": [
+    {
+      "metrics": {
+        "overall.cost": 0,
+        "sales.cost": 0,
+        "overall.tokens": 0,
+        "sales.tokens": 0,
+        "overall.clarification": 1,
+        "sales.clarification": 1,
+        "overall.calls": 0,
+        "sales.calls": 0,
+        "overall.fallback": 0,
+        "sales.fallback": 0,
+        "overall.execution": 1,
+        "sales.execution": 1,
+        "overall.correct": 1,
+        "sales.correct": 1,
+        "overall.complete": 1,
+        "sales.complete": 1,
+        "overall.chart": 0.9578947368421052,
+        "sales.chart": 0.9672131147540983,
+        "overall.insight": 1,
+        "sales.insight": 1,
+        "overall.retrieval": 1,
+        "sales.retrieval": 1,
+        "overall.followup": 1,
+        "sales.followup": 1,
+        "saas.cost": 0,
+        "saas.tokens": 0,
+        "saas.clarification": 1,
+        "saas.calls": 0,
+        "saas.fallback": 0,
+        "saas.execution": 1,
+        "saas.correct": 1,
+        "saas.complete": 1,
+        "saas.chart": 0.9534883720930233,
+        "saas.insight": 1,
+        "saas.retrieval": 1,
+        "saas.followup": 1,
+        "inventory.cost": 0,
+        "inventory.tokens": 0,
+        "inventory.clarification": 1,
+        "inventory.calls": 0,
+        "inventory.fallback": 0,
+        "inventory.execution": 1,
+        "inventory.correct": 1,
+        "inventory.complete": 1,
+        "inventory.chart": 0.948051948051948,
+        "inventory.insight": 1,
+        "inventory.retrieval": 1,
+        "inventory.followup": 1
+      },
+      "failures": [
+        [
+          163,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          164,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          180,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          195,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          213,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          214,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          230,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          245,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          263,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          264,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          280,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          295,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ]
+      ],
+      "seconds": 11.728136777877808
+    },
+    {
+      "metrics": {
+        "overall.cost": 0,
+        "sales.cost": 0,
+        "overall.tokens": 0,
+        "sales.tokens": 0,
+        "overall.clarification": 1,
+        "sales.clarification": 1,
+        "overall.calls": 0,
+        "sales.calls": 0,
+        "overall.fallback": 0,
+        "sales.fallback": 0,
+        "overall.execution": 1,
+        "sales.execution": 1,
+        "overall.correct": 1,
+        "sales.correct": 1,
+        "overall.complete": 1,
+        "sales.complete": 1,
+        "overall.chart": 0.9578947368421052,
+        "sales.chart": 0.9672131147540983,
+        "overall.insight": 1,
+        "sales.insight": 1,
+        "overall.retrieval": 1,
+        "sales.retrieval": 1,
+        "overall.followup": 1,
+        "sales.followup": 1,
+        "saas.cost": 0,
+        "saas.tokens": 0,
+        "saas.clarification": 1,
+        "saas.calls": 0,
+        "saas.fallback": 0,
+        "saas.execution": 1,
+        "saas.correct": 1,
+        "saas.complete": 1,
+        "saas.chart": 0.9534883720930233,
+        "saas.insight": 1,
+        "saas.retrieval": 1,
+        "saas.followup": 1,
+        "inventory.cost": 0,
+        "inventory.tokens": 0,
+        "inventory.clarification": 1,
+        "inventory.calls": 0,
+        "inventory.fallback": 0,
+        "inventory.execution": 1,
+        "inventory.correct": 1,
+        "inventory.complete": 1,
+        "inventory.chart": 0.948051948051948,
+        "inventory.insight": 1,
+        "inventory.retrieval": 1,
+        "inventory.followup": 1
+      },
+      "failures": [
+        [
+          163,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          164,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          180,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          195,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          213,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          214,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          230,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          245,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          263,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          264,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          280,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          295,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ]
+      ],
+      "seconds": 17.073218822479248
+    },
+    {
+      "metrics": {
+        "overall.cost": 0,
+        "sales.cost": 0,
+        "overall.tokens": 0,
+        "sales.tokens": 0,
+        "overall.clarification": 1,
+        "sales.clarification": 1,
+        "overall.calls": 0,
+        "sales.calls": 0,
+        "overall.fallback": 0,
+        "sales.fallback": 0,
+        "overall.execution": 1,
+        "sales.execution": 1,
+        "overall.correct": 1,
+        "sales.correct": 1,
+        "overall.complete": 1,
+        "sales.complete": 1,
+        "overall.chart": 0.9578947368421052,
+        "sales.chart": 0.9672131147540983,
+        "overall.insight": 1,
+        "sales.insight": 1,
+        "overall.retrieval": 1,
+        "sales.retrieval": 1,
+        "overall.followup": 1,
+        "sales.followup": 1,
+        "saas.cost": 0,
+        "saas.tokens": 0,
+        "saas.clarification": 1,
+        "saas.calls": 0,
+        "saas.fallback": 0,
+        "saas.execution": 1,
+        "saas.correct": 1,
+        "saas.complete": 1,
+        "saas.chart": 0.9534883720930233,
+        "saas.insight": 1,
+        "saas.retrieval": 1,
+        "saas.followup": 1,
+        "inventory.cost": 0,
+        "inventory.tokens": 0,
+        "inventory.clarification": 1,
+        "inventory.calls": 0,
+        "inventory.fallback": 0,
+        "inventory.execution": 1,
+        "inventory.correct": 1,
+        "inventory.complete": 1,
+        "inventory.chart": 0.948051948051948,
+        "inventory.insight": 1,
+        "inventory.retrieval": 1,
+        "inventory.followup": 1
+      },
+      "failures": [
+        [
+          163,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          164,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          180,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          195,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          213,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          214,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          230,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          245,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          263,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          264,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          280,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ],
+        [
+          295,
+          {
+            "cost": 0,
+            "tokens": 0,
+            "execution": true,
+            "correct": true,
+            "complete": true,
+            "chart": false,
+            "insight": true,
+            "retrieval": true,
+            "calls": 0,
+            "fallback": 0
+          }
+        ]
+      ],
+      "seconds": 13.128145456314087
+    }
+  ]
+}
