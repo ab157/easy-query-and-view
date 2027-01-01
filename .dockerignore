@@ -1,0 +1,13 @@
+node_modules
+dist
+*.sqlite*
+.env
+.env.*
+.local
+*.pw
+*.key
+*.pem
+.git
+reports
+tests
+__pycache__

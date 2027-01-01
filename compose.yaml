@@ -1,0 +1,51 @@
+services:
+  database:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_PASSWORD: ${PG_OWNER_PASSWORD:?set bootstrap password}
+      QC_PASSWORD: ${QC_PASSWORD:?set a different reader password}
+    volumes:
+      - db:/var/lib/postgresql/data
+      - ./seed.sql:/docker-entrypoint-initdb.d/seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -h 127.0.0.1 -U postgres"]
+      interval: 3s
+      retries: 30
+      timeout: 2s
+  app:
+    build: .
+    depends_on:
+      database:
+        condition: service_healthy
+    ports: ["127.0.0.1:8090:8090"]
+    environment:
+      USE_PGVECTOR: "1"
+      PGHOST: database
+      PGUSER: qc_reader
+      PGPASSWORD: ${QC_PASSWORD}
+      PGDATABASE: postgres
+      QC_STATE: /state/app.sqlite
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-}
+      QC_PROVIDERS: ${QC_PROVIDERS:-local}
+      QC_DEMO: ${QC_DEMO:-1}
+      QC_LOCAL_FALLBACK: ${QC_LOCAL_FALLBACK:-1}
+      QC_EMBEDDINGS: ${QC_EMBEDDINGS:-local}
+      QC_SALES_DSN: ${QC_SALES_DSN:-}
+      QC_SAAS_DSN: ${QC_SAAS_DSN:-}
+      QC_INVENTORY_DSN: ${QC_INVENTORY_DSN:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+      LANGFUSE_HOST: ${LANGFUSE_HOST:-https://cloud.langfuse.com}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      ALERT_TO: ${ALERT_TO:-}
+      INFRA_USD: ${INFRA_USD:-0}
+    volumes: ["state:/state"]
+volumes:
+  db:
+  state:
