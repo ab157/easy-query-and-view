@@ -1,0 +1,22 @@
+name: Quality gates
+on: [push, pull_request]
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: npm ci && npm run build
+      - run: |
+          echo "PG_OWNER_PASSWORD=$(openssl rand -hex 32)" >> .env
+          echo "QC_PASSWORD=$(openssl rand -hex 32)" >> .env
+          docker compose up -d --wait database
+          docker compose build app
+          docker compose run --rm --user root -v "$PWD:/checks" -w /checks app sh -ec 'pip install pytest && python -m pytest -q && python evaluate.py && python gates.py'
+      - if: always()
+        run: docker compose down -v
